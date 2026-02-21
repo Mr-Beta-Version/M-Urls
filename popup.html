@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>M-Urls</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>M-Urls</h1>
+
+    <label for="urls">Paste URLs (one per line)</label>
+    <textarea id="urls" placeholder="https://example.com
+https://google.com"></textarea>
+
+    <div class="row">
+      <button id="openBtn" class="primary">Open Tabs</button>
+      <button id="clearBtn">Clear</button>
+    </div>
+
+    <div class="row2">
+      <label class="chk">
+        <input type="checkbox" id="dedupe" checked />
+        Remove duplicates
+      </label>
+
+      <label class="chk">
+        <input type="checkbox" id="sanitize" checked />
+        Auto add https if missing
+      </label>
+    </div>
+
+    <p id="status" class="status"></p>
+    <p class="tip">Tip: You can paste from any list. Blank lines are ignored.</p>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
